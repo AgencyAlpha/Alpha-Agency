@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:50:58",
+  "actualizado": "2026-11-28T20:53:42",
   "semanas": [
     {
       "numero": 1,
@@ -43,7 +43,22 @@
         {
           "nombre": "Jueves",
           "fecha": "2073-07-13",
-          "eventos": []
+          "eventos": [
+            {
+              "id": 2,
+              "inicio": "9:00 AM",
+              "inicioMin": 540,
+              "fin": null,
+              "canal": "🏦┊「edificio-central」",
+              "titulo": "Segunda Entrevista",
+              "personajes": [
+                "Judai Yuki",
+                "Noah Voltaire",
+                "Static Shock"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1518208490500522115/1519119731360272455"
+            }
+          ]
         },
         {
           "nombre": "Viernes",
