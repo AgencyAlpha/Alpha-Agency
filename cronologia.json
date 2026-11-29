@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:13:52",
+  "actualizado": "2026-11-28T21:20:31",
   "semanas": [
     {
       "numero": 1,
@@ -177,6 +177,19 @@
                 "💉𝓜𝓲𝓷𝓭𝔂 𝓐𝓽𝓱𝓮𝓻𝓼𝓸𝓷🔥"
               ],
               "enlace": "https://discord.com/channels/1316459624366477363/1543407927476490321/1543448348877394022"
+            },
+            {
+              "id": 7,
+              "inicio": "1:05 PM",
+              "inicioMin": 785,
+              "fin": null,
+              "canal": "🏡┊「Mansión Rindou」",
+              "titulo": "Misión - Escoltando a una princesa",
+              "personajes": [
+                "¡𝐌𝐚𝐲!",
+                "𝓔𝓿𝓪 𝓑𝓮𝓷𝓮𝓭𝓮𝓽𝓽𝓲"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1543409019941818379/1543487260484304967"
             },
             {
               "id": 5,
