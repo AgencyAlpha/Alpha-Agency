@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:20:31",
+  "actualizado": "2026-11-28T21:44:41",
   "semanas": [
     {
       "numero": 1,
@@ -79,6 +79,18 @@
                 "𝓔𝓿𝓪 𝓑𝓮𝓷𝓮𝓭𝓮𝓽𝓽𝓲"
               ],
               "enlace": "https://discord.com/channels/1316459624366477363/1518208490500522115/1520927349753905363"
+            },
+            {
+              "id": 8,
+              "inicio": "12:00 PM",
+              "inicioMin": 720,
+              "fin": null,
+              "canal": "🪦┊「cementerio」",
+              "titulo": "Cementerio - Noah",
+              "personajes": [
+                "Noah Voltaire"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1521604756286734486/1521609957336940575"
             }
           ]
         },
