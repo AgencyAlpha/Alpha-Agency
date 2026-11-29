@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:08:56",
+  "actualizado": "2026-11-28T21:11:34",
   "semanas": [
     {
       "numero": 1,
@@ -162,7 +162,31 @@
         {
           "nombre": "Lunes",
           "fecha": "2073-07-24",
-          "eventos": []
+          "eventos": [
+            {
+              "id": 5,
+              "inicio": "9:00 PM",
+              "inicioMin": 1260,
+              "fin": null,
+              "canal": "⚓┊「puerto」",
+              "titulo": "Primer día - Reunión",
+              "personajes": [
+                "Akihiro Yamamoto",
+                "Helen Logan",
+                "Judai Yuki",
+                "Mindy Atherson",
+                "Moxy",
+                "Nathan Pouls",
+                "Noah Voltaire",
+                "Static Shock",
+                "YAKUI FUTABA",
+                "¡𝐌𝐚𝐲!",
+                "▄︻⃟デ𝑨𝒏𝒅𝒓𝒆𝒂𝒔 ⃝⃟🍷⃟⃝ 𝑽𝒂𝒍𝒆𝒓𝒊𝒂𝒏𝒛═⃟═━一",
+                "𝓔𝓿𝓪 𝓑𝓮𝓷𝓮𝓭𝓮𝓽𝓽𝓲"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1520902979882975272/1543295894651273256"
+            }
+          ]
         },
         {
           "nombre": "Martes",
