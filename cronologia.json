@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:53:42",
+  "actualizado": "2026-11-28T20:57:42",
   "semanas": [
     {
       "numero": 1,
@@ -63,7 +63,24 @@
         {
           "nombre": "Viernes",
           "fecha": "2073-07-14",
-          "eventos": []
+          "eventos": [
+            {
+              "id": 3,
+              "inicio": "9:00 AM",
+              "inicioMin": 540,
+              "fin": null,
+              "canal": "🏦┊「edificio-central」",
+              "titulo": "Tercera entrevista",
+              "personajes": [
+                "Noah Voltaire",
+                "YAKUI FUTABA",
+                "¡𝐌𝐚𝐲!",
+                "▄︻⃟デ𝑨𝒏𝒅𝒓𝒆𝒂𝒔 ⃝⃟🍷⃟⃝ 𝑽𝒂𝒍𝒆𝒓𝒊𝒂𝒏𝒛═⃟═━一",
+                "𝓔𝓿𝓪 𝓑𝓮𝓷𝓮𝓭𝓮𝓽𝓽𝓲"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1518208490500522115/1520927349753905363"
+            }
+          ]
         },
         {
           "nombre": "Sábado",
