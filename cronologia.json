@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:05:23",
+  "actualizado": "2026-11-28T21:08:56",
   "semanas": [
     {
       "numero": 1,
@@ -98,7 +98,7 @@
       "numero": 2,
       "inicio": "2073-07-17",
       "fin": "2073-07-23",
-      "abierta": true,
+      "abierta": false,
       "hilo": "https://discord.com/channels/1316459624366477363/1576403147176280214",
       "dias": [
         {
@@ -148,6 +148,50 @@
         {
           "nombre": "Domingo",
           "fecha": "2073-07-23",
+          "eventos": []
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "inicio": "2073-07-24",
+      "fin": "2073-07-30",
+      "abierta": true,
+      "hilo": "https://discord.com/channels/1316459624366477363/1576404522623041627",
+      "dias": [
+        {
+          "nombre": "Lunes",
+          "fecha": "2073-07-24",
+          "eventos": []
+        },
+        {
+          "nombre": "Martes",
+          "fecha": "2073-07-25",
+          "eventos": []
+        },
+        {
+          "nombre": "Miércoles",
+          "fecha": "2073-07-26",
+          "eventos": []
+        },
+        {
+          "nombre": "Jueves",
+          "fecha": "2073-07-27",
+          "eventos": []
+        },
+        {
+          "nombre": "Viernes",
+          "fecha": "2073-07-28",
+          "eventos": []
+        },
+        {
+          "nombre": "Sábado",
+          "fecha": "2073-07-29",
+          "eventos": []
+        },
+        {
+          "nombre": "Domingo",
+          "fecha": "2073-07-30",
           "eventos": []
         }
       ]
