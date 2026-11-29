@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:46:49",
+  "actualizado": "2026-11-28T20:50:58",
   "semanas": [
     {
       "numero": 1,
@@ -21,7 +21,24 @@
         {
           "nombre": "Miércoles",
           "fecha": "2073-07-12",
-          "eventos": []
+          "eventos": [
+            {
+              "id": 1,
+              "inicio": "9:00 AM",
+              "inicioMin": 540,
+              "fin": null,
+              "canal": "🏦┊「edificio-central」",
+              "titulo": "Primera Entrevista",
+              "personajes": [
+                "Akihiro Yamamoto",
+                "Helen Logan",
+                "Mindy Atherson",
+                "Nathan Pouls",
+                "Noah Voltaire"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1518208490500522115/1518707512331731036"
+            }
+          ]
         },
         {
           "nombre": "Jueves",
