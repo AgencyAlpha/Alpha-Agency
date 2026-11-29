@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:11:34",
+  "actualizado": "2026-11-28T21:13:52",
   "semanas": [
     {
       "numero": 1,
@@ -163,6 +163,21 @@
           "nombre": "Lunes",
           "fecha": "2073-07-24",
           "eventos": [
+            {
+              "id": 6,
+              "inicio": "12:00 PM",
+              "inicioMin": 720,
+              "fin": null,
+              "canal": "🧱┊「zona-en-construcción」",
+              "titulo": "Misión - QUE LLUEVEN PIEZAS",
+              "personajes": [
+                "Judai Yuki",
+                "Static Shock",
+                "YAKUI FUTABA",
+                "💉𝓜𝓲𝓷𝓭𝔂 𝓐𝓽𝓱𝓮𝓻𝓼𝓸𝓷🔥"
+              ],
+              "enlace": "https://discord.com/channels/1316459624366477363/1543407927476490321/1543448348877394022"
+            },
             {
               "id": 5,
               "inicio": "9:00 PM",
